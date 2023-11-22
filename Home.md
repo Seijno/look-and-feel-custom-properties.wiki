@@ -18,7 +18,7 @@ in de root definieer ik alle properties met voorbeeld:
     
 }`
 Hierdoor kan ik stylen door enkel de "--" namen te gebruiken, voorbeeld:
-`.kaart{
+.kaart{
     width: var(--cartwidth);
     height: var(--cartheight);
     border: var(--cartborder);
@@ -26,5 +26,5 @@ Hierdoor kan ik stylen door enkel de "--" namen te gebruiken, voorbeeld:
     background: var(--secondarycolor);
     color: var(--maincolor);
     text-align: var(--text-center);
-}`
-`var` zorgt ervoor dat het gaat kijken in de root voor de naam die erin wordt gegeven.
+}
+var zorgt ervoor dat het gaat kijken in de root voor de naam die erin wordt gegeven.
