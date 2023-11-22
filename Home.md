@@ -4,7 +4,7 @@ Hier ga ik uitleggn wat ik gedaan heb en hoe.
 
 ## properties
 in de root definieer ik alle properties met voorbeeld:
-`:root{
+```:root{
     --maincolor: #000;
     --secondarycolor: #c2edce;
     --btnhover: underline;
@@ -16,7 +16,7 @@ in de root definieer ik alle properties met voorbeeld:
     --centering: 0 auto;
     --text-center: center
     
-}`
+}```
 Hierdoor kan ik stylen door enkel de "--" namen te gebruiken, voorbeeld:
 .kaart{
     width: var(--cartwidth);
